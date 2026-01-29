@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="zh"><Esri><CreaDate>20231229</CreaDate><CreaTime>10160000</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\3D Analyst Tools.tbx\SurfaceSlope" Date="20231229" Time="101600">SurfaceSlope C:\ArcEngine_Prj\data\raster\y5.tin C:\ArcEngine_Prj\data\raster\l6.shp PERCENT # SlopeCode 1 0</Process></lineage></DataProperties></Esri></metadata>
